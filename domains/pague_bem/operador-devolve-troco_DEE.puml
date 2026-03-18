@@ -1,0 +1,58 @@
+#https://plantuml.com/mindmap-diagram
+
+@startmindmap
+
+title operador devolve troco - example mapping
+
+'<https://johnfergusonsmart.com/feature-mapping-a-simpler-path-from-stories-to-executable-acceptance-criteria/>
+'<https://johnfergusonsmart.com/feature-mapping-a-lightweight-requirements-discovery-practice-for-agile-teams/>
+
+header 
+Sistema: Pague Bem
+end header
+
+footer
+Dor: erro no troco devolvido
+Objetivo: aumentar faturamento em 20% e aumentar taxa de satisfação dos clientes para promotores
+Ator: operador de caixa
+Impacto: estimular mais consumo e realiza a venda corretamente
+Narrativa: 30% dos pagamentos no interior de São Paulo estão sendo feitos em dinheiro. No horário de pico mais de 30 pessoas na fila. Identificar quais notas e moedas devolver precisa ser feito rapidamente.
+end footer
+
+* Entregável: operador devolve troco
+** Regra: 1 devolução correta do troco
+***: Exemplo: 1.1 O troco é devolvido corretamente pois o caixa tem saldo suficiente 
+    troco: 1,99
+    notas de 2,00: 1
+    moedas de 0,01:9
+    => pedido: desnecessário
+    => devolução: 1 nota de 2,00 e 9 moedas de 0,01
+    => operador atualiza quantidade de notas e moedas no caixa
+    => saldo do caixa consistente
+    => operador atuou conforme esperado
+;
+***: Exemplo: 1.2 O troco é devolvido corretamente mediante pedido de mais notas e moedas
+    troco: 1,99
+    notas de 2,00: 0
+    moedas de 0,01:0
+    => pedido: 1 nota de 2,00 e 9 moedas de 0,01
+    => devolução: 1 nota de 2,00 e 9 moedas de 0,01
+    => operador atualiza quantidade de notas e moedas no caixa
+    => saldo do caixa consistente
+    => operador atuou conforme esperado
+;
+****: Dúvida 1.2.1: 
+O que deve acontecer se o operador não tiver notas ou moedas suficientes para devolver o troco?
+;
+** Regra: 2 devolução incorreta do troco
+***: Exemplo: 2.1 O troco é devolvido incorretamente mas o caixa tem saldo suficiente
+    troco: 1,99
+    notas de 2,00: 2
+    moedas de 0,01:9
+    => pedido: desnecessário
+    => devolução: 2 notas de 2,00 e nenhuma moeda
+    => operador atualiza quantidade de notas e moedas no caixa
+    => saldo do caixa indica inconsistência
+    => operador é notificado para corrigir o erro
+;
+@endmindmap

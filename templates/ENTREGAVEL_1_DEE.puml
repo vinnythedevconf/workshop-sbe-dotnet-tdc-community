@@ -1,0 +1,46 @@
+@startmindmap
+
+title ENTREGÁVEL - example mapping
+
+'<https://plantuml.com/mindmap-diagram>
+'<https://johnfergusonsmart.com/feature-mapping-a-simpler-path-from-stories-to-executable-acceptance-criteria/>
+'<https://johnfergusonsmart.com/feature-mapping-a-lightweight-requirements-discovery-practice-for-agile-teams/>
+
+header
+SISTEMA
+end header
+
+footer 
+DOR
+OBJETIVO
+ATOR
+IMPACTO
+NARRATIVA
+end footer
+
+* Entregável
+** Regra 1
+***:Exemplo 1.1 
+    descrição
+;
+**** Dúvida 1.1.1
+***:Exemplo 1.2 
+    descrição
+;
+** Regra 2
+***:Exemplo 2.1 
+    descrição
+;
+***:Exemplo 2.2 
+<code>
+    descrição
+</code>
+;
+***:Exemplo 2.3 
+    descrição
+;
+***:Exemplo 2.4 
+    descrição
+;
+
+@endmindmap

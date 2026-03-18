@@ -1,0 +1,66 @@
+@startmindmap
+
+title coordenação define grade da trilha - example mapping
+
+'https://plantuml.com/mindmap-diagram
+'<https://johnfergusonsmart.com/feature-mapping-a-simpler-path-from-stories-to-executable-acceptance-criteria/>
+'<https://johnfergusonsmart.com/feature-mapping-a-lightweight-requirements-discovery-practice-for-agile-teams/>
+
+header
+The Developer Conference - TDC
+end header
+
+footer 
+Dor: excesso de submissões pode prejudizar a qualidade da grade da trilha
+Objetivo: máxima participação de congressistas e de patrocinadores na edição TDC Floripa 2026
+Atores: coordenação de trilha, coordenador de trilha
+Impacto: promove participação máxima de congressistas em sua trilha
+Narrativa: 500 submissões na trilha de IA e 5 semanas para definir a grade
+end footer
+
+* coordenação define grade da trilha
+**: coordenador avalia submissão
+    * coordenador escolhe uma submissão para avaliar
+    * coordenador define critérios para análise
+    * coordenador analisa dados da palestra 
+    * coordenador analisa histórico da trilha
+    * coordenador considera orientações da organização de evento
+    * coordenador considera nota dos demais coordenadores de trilha
+    => nota da submissão
+    => posição no ranking
+    => tempo de análise em minutos
+;
+***: vinny avalia submissão bem definida
+    * vinny escolhe submissão sobre agentes de IA em robótica
+    * vinny define título, assunto, organização do tempo, empresa, notas dos palestrantes, notas de palestras do assunto
+    * agentes inteligentes na entrega de mercadorias com drones; case de um dos maiores marketplaces da américa latina; projeto opensource para criar seu próprio agente;SWOT
+    * nunca palestraram no evento; canal no Youtube com 200K inscritos e mais de 200 videos publicados
+    * assunto nunca foi apresentado na trilha
+    * não existe outra palestra da mesma empresa; dados não ferem o código de ética do evento
+    * vinny identifica notas 9, 8 e 10 dos outros coordenadores de trilha
+    * 9/10
+    * 010/500
+    * 10
+;
+***:vinny avalia submissão mal definida
+    * vinny escolhe submissão sobre fundamentos da IA
+    * vinny define título e assunto, organização do tempo, empresa, notas dos palestrantes, notas de palestras do assunto
+    * fine tuning, machine learning, RAG, redes neurais; sem exemplos apenas slides; sem storytelling
+    * palestrante tem nota 3/5 em outras 2 aprovações
+    * assunto já foi apresentado em várias edições anteriores do evento; notas de palestras semelhantes vem reduzindo
+    * não existe outra palestra da mesma empresa, dados não ferem o código de ética do evento
+    * vinny identifica notas 0, 4 e 5 dos outros coordenadores de trilha
+    * 5/10
+    * 450/500
+    * 2
+;
+
+left side 
+
+** coordenação define palestras da trilha
+** coordenação define painel da trilha
+** coordenação comunica grade para organização do evento
+** organização do evento publica grade da trilha
+
+
+@endmindmap
